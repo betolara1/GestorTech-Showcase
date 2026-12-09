@@ -11,9 +11,27 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-> 🔒 **Código privado**: sistema desenvolvido como freelancer. Este repositório apresenta o projeto: problema, solução e arquitetura. Posso demonstrar o código em entrevista.
+> 🔒 **Código privado**: sistema desenvolvido como freelancer. Este repositório apresenta o projeto: problema, solução, arquitetura e telas. Posso demonstrar o código em entrevista.
 
 </div>
+
+---
+
+## 📸 Telas
+
+> Telas capturadas rodando o sistema localmente com dados fictícios.
+
+| Painel inicial | Dashboard financeiro |
+|---|---|
+| ![Painel](assets/inicio.png) | ![Dashboard](assets/dashboard.png) |
+
+| Gráficos (despesas, pagamentos, faturamento, melhores clientes) | Relatório de serviços |
+|---|---|
+| ![Gráficos](assets/dashboard-graficos.png) | ![Serviços](assets/servicos.png) |
+
+| Relatório de clientes |
+|---|
+| ![Clientes](assets/clientes.png) |
 
 ---
 
