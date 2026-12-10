@@ -7,9 +7,7 @@
 ![PHP](https://img.shields.io/badge/PHP_8.1-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=for-the-badge&logo=php&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 > 🔒 **Código privado**: sistema desenvolvido como freelancer. Este repositório apresenta o projeto: problema, solução, arquitetura e telas. Posso demonstrar o código em entrevista.
 
@@ -68,7 +66,6 @@ graph TD
 
 - **Separação simples por responsabilidade:** páginas só exibem, *actions* gravam e a API responde aos gráficos e consultas por AJAX, sem framework pesado para um sistema desse porte.
 - **Docker Compose** sobe a aplicação e o MySQL, com o banco criado na primeira execução.
-- **GitHub Actions** valida o `composer.json`, instala as dependências, verifica a sintaxe PHP e roda o **PHPUnit** a cada push.
 
 ---
 
@@ -79,7 +76,6 @@ graph TD
 | Back-end | PHP 8.1 · MySQL |
 | Front-end | HTML · CSS · JavaScript |
 | Relatórios | FPDF |
-| Qualidade | PHPUnit · GitHub Actions |
 | Infra | Docker · Docker Compose |
 
 ---
